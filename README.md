@@ -30,6 +30,7 @@ Looking for an **internship from April 2027**, then a **work-study position for 
 - [Kagaribi](https://github.com/imran-nogueira/kagaribi-action-game) — a 2D action game built in object-oriented programming
 - [Codename](https://github.com/imran-nogueira/codename-prompt-injection-lab) — attacking and hardening a local LLM that guards a secret
 - [Star Trek Lunar Lander](https://github.com/imran-nogueira/starttrek-lunar-lander-rl) — two AI agents trained to land a spacecraft
+- [PERSONA](https://github.com/imran-nogueira/persona-n8n-news-agent) — an N8N chatbot that sends a daily AI-written news digest
 
 #### Stack
 
